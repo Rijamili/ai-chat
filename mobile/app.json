@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "mobile",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["web", "android", "ios"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
